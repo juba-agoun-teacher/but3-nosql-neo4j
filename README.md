@@ -25,7 +25,7 @@ Installez Neo4j depuis le fichier téléchargé en suivant les instructions par 
 
 ## 2. Prise en main 
 
-Créer une instance que vous nommerez "R501" (Remplir le formulaire, et ne pas oublier d'introduire un mot de passe sur 8 caractères). Ensuite, vous créez une base de données locale "GoT".
+Créer un nouveau projet que vous nommerez "R501". Ensuite, vous créez une base de données locale "GoT" (Remplir le formulaire, et ne pas oublier d'introduire un mot de passe sur 8 caractères).
 
 ### 2.1 Modélisation en graphe 
 Un beau matin, vous vous réveillez en __Westeros__, le monde de Game Of Thrones, sans aucune connaissance historique. Afin d'y survivre, il va falloir intégrer les informations du royaume. Nous allons pour cela utiliser une base de données orientée graphe Neo4J.
@@ -38,7 +38,7 @@ Avant toute chose! Vous allez devoir vous ajouter au monde que vous venez de rej
 <details>
 <summary>Indication si vous en avez vraiment vraiment besoin</summary> (Cliquez sur la flèche pour voir l'indice)
 
-> Le label est :personnage. <br>
+> Le label est :personnage. 
 >{name : 'Eric', nickname : 'Dupont' }
 
 </details>
@@ -55,8 +55,8 @@ Avant toute chose! Vous allez devoir vous ajouter au monde que vous venez de rej
 
 > Créer d'abord les deux nœuds avec l'instruction CREATE.<br>
 ```
-CREATE(gregor:personnage { name : '...', nickname : '...' }) <br>
-CREATE(oberyn:...) <br>
+CREATE(gregor:personnage { name : '...', nickname : '...' })
+CREATE(oberyn:...) 
 ```
 
 </details>
